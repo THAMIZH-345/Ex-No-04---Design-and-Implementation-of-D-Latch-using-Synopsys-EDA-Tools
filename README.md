@@ -4,7 +4,6 @@
 The aim is to design, implement, and analyze a D Latch using Synopsys EDA tools, ensuring accurate sequential logic operation through waveform analysis and performance verification.
 
 ## Tools Required
-
 ### Synopsys EDA Suite
 - Synopsys Custom Compiler – For CMOS schematic design.
 - Synopsys PrimeWave Design Environment – For simulation setup and waveform analysis.
